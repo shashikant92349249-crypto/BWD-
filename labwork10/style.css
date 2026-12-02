@@ -1,0 +1,23 @@
+h2{
+    text-align: center;
+}
+
+.navbar ul{
+    list-style-type: none;
+    background-color: pink;
+    overflow: hidden;
+    padding: 0px;
+    margin: 0px;
+}
+.navbar a{
+color: rgb(15, 15, 226);
+padding: 15px;
+display: block;
+text-align: center;
+}
+.navbar a:hover{
+    background-color: rgb(213, 62, 62);
+}
+.navbar li{
+    float: left;
+}
