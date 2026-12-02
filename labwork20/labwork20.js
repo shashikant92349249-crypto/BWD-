@@ -1,0 +1,1 @@
+window.alert(`THIS IS ONLY FOR UNIVERSITY STUDENTS`);
