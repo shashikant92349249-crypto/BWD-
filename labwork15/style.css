@@ -1,0 +1,36 @@
+.navbar{
+    background-color: #b093f3;
+
+
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    margin-top: 200px;
+    margin-left: 200px;
+    align-items: center;
+    color: rgb(36, 9, 24);
+    animation-duration: 5s;
+    animation-name: spin;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+    animation-direction:alternate ;
+}   
+.navbar:hover{
+    background-color: blue;
+    animation-play-state: paused;
+}
+@keyframes spin{
+    0%{
+
+    }
+    50%{
+        scale: 2;
+    }
+
+   100%{
+    transform: rotate(360deg);
+    border-radius: 50%;
+    scale: 2;
+   }
